@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "Test-CheckChanges-0.14.tar.gz",
+      "gost12": "feb419a7ecfeb5c033d9d6a1345575029e1260976b943696c130ec824805d180",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Test-CheckChanges-0.14.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/modules/by-module/Test/Test-CheckChanges-0.14.tar.gz",
+      "sha256": "43678d2f670b241e9568b4e4f45aa42aa79bb2350d0d804c830392aeff6f54c4",
+      "size": 42174,
+      "token": "https://cpan.metacpan.org/modules/by-module/Test/Test-CheckChanges-0.14.tar.gz",
+      "wanted": "Test-CheckChanges-0.14.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Test-CheckChanges",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.14-1",
+    "name": "perl-Test-CheckChanges",
+    "release": "1",
+    "version": "0.14"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Test-CheckChanges.spec",
+    "gost12": "63eb761ad47b2c71c4af27ae073b0bce336673b739e76be43e6b34383fc32136",
+    "preprocessed_sha256": "c6c05ef4bf5fe1f8bacef4cbf9badcd872db2c1b4e203f0d57fafcd9e669f613",
+    "sha256": "b5b0abbaa81574d3e07d0f732783bd3b6dc3e8b1e296566cdd24aff9bddefc79"
+  }
+}
